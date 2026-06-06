@@ -1,33 +1,41 @@
-# Plagiarism Detector Using String Matching Algorithms
+# Plagiarism Detection Engine
 
-An industry-grade, multi-stage textual alignment verification system that uses cascading string matching algorithms to detect verbatim copying, structural text-shuffling, and paraphrasing across large document collections.
+An industrial-grade, full-stack text similarity analytics pipeline designed to detect content duplication, structural derivation, and academic anomalies. Built with a highly responsive React frontend and a robust Python FastAPI backend microservice, this architecture executes deterministic string matching alongside statistical and vector similarity models to provide holistic content evaluation.
 
-## 🚀 Key Architectural Features
-- **Sub-Linear Search ($O(1)$ Lookup via MinHash LSH):** Avoids slow $O(N^2)$ comparisons by grouping similar text patterns into hyper-dimensional locality buckets.
-- **Resilient Fingerprinting (Chazelle Winnowing):** Uses structural sampling of local hash minima to flag content edits, insertion changes, and word-shuffling.
-- **Verbatim Validation Sequence Trackers:** Implements Knuth-Morris-Pratt (KMP) along with windowed Rabin-Karp rolling hashes to pinpoint matching text coordinates.
-- **Linguistic Vector Alignments:** Integrates token-level Jaccard indexing models and TF-IDF cosine metrics to highlight subtle paraphrasing.
-- **Full-Stack Interface UI Portal:** Exposes backend pipelines through automated FastAPI endpoints connected to a responsive React.js single-page dashboard.
+---
 
-## 📁 System Folder Blueprint
-- `documents/`: Testing text corpora containing various types of sample plagiarism.
-- `src/`: Core Python microservice backend algorithms and API routers.
-- `src_frontend/`: User interface views, application state hooks, and client components.
+## 🚀 Key Features
 
-## 🛠️ Step-by-Step Installation and Deployment Guide
+* **Verbatim String Tracking:** Linear-time exact string lookup utilizing advanced indexing patterns.
+* **Multi-Model Analytics:** Combines character overlap metrics with token-based and structural similarity scores.
+* **State-Driven Alerts:** Clean, security-focused UI alert component replacing unsafe browser `alert()` models.
+* **Responsive Metrics Dashboard:** Real-time rendering of alignment indexes, coverage scores, and flagged source segments.
 
-### System Prerequisites
-Ensure you have **Python 3.10+** and **Node.js (v18+)** installed on your machine.
+---
 
-### Backend Setup
-```bash
-# Create and activate Python virtual environment container
-python -m venv venv
-source venv/bin/activate  # On Windows use `.\venv\Scripts\activate`
+## 🛠️ Tech Stack
 
-# Install required modules
-pip install -r requirements.txt
+* **Frontend:** React (Vite Dev Engine), JavaScript (ES6+), Vanilla Inline CSS Components
+* **Backend:** Python 3.10+, FastAPI Framework, Pydantic v2 (Data Validation), Uvicorn (ASGI Web Server)
 
-# Start the FastAPI web service backend
-uvicorn src.app:app --host 127.0.0.1 --port 8000
-![Application Dashboard](./assets/dashboard_home.png)
+---
+
+## 📁 Project Architecture
+
+```text
+Plagiarism-Detector-String-Matching/
+│
+├── src/                       # FastAPI Backend Microservice
+│   ├── app.py                 # Core API Routing & Endpoint Logic
+│   ├── exact.py               # Verbatim Match Tracking Engine
+│   ├── similarity.py          # Jaccard & Vector Token Computations
+│   └── scoring.py             # Composite Weight Synthesizer
+│
+├── src_frontend/              # React Frontend Application
+│   ├── App.jsx                # UI Container, Event Handlers & Layout
+│   └── main.jsx               # React Virtual DOM Anchor Root Entry
+│
+├── index.html                 # Root Template Injection Layout
+├── vite.config.js             # Vite Dev System Reverse-Proxy Config
+├── requirements.txt           # Python Pipeline Dependency Matrix
+└── package.json               # Node Module Script Target Allocations
