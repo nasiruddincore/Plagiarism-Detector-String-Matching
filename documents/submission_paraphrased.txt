@@ -1,0 +1,1 @@
+An overview of the KMP method demonstrates tracking string values through pre-calculated prefix metrics to remove repeated comparison loops. Furthermore, using LSH indexing structures provides rapid near-duplicate detection across corporate scale document repositories.

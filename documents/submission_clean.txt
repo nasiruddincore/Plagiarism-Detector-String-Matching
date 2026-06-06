@@ -1,0 +1,1 @@
+In this course, we learn about software engineering principles and web system designs. Students write clean documentation, build interactive single-page frontends, and configure structural relational tables to capture production state engines without issues.

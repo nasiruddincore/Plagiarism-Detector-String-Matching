@@ -1,0 +1,1 @@
+The Knuth-Morris-Pratt algorithm functions by searching for occurrences of a distinct pattern within a main text string by employing an auxiliary Longest Prefix Suffix array. This array pre-computes matching sub-patterns to effectively prevent redundant lookups. Locality-Sensitive Hashing significantly reduces processing overhead on large textual databases.

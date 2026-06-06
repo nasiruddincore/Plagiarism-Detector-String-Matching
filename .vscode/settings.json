@@ -1,0 +1,25 @@
+{
+  "cSpell.words": [
+    "Chazelle",
+    "Karp",
+    "Jaccard",
+    "jaccard",
+    "venv",
+    "uvicorn",
+    "tfidf",
+    "ngrams",
+    "ngram",
+    "vectorizer",
+    "tobytes",
+    "pymmh",
+    "pymmh3",
+    "mmh3",
+    "frontends",
+    "pydantic",
+    "fastapi",
+    "sonarlint"
+  ],
+  "python.analysis.extraPaths": [
+    "./venv/Lib/site-packages"
+  ]
+}
